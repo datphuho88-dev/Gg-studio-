@@ -1,0 +1,6 @@
+{
+  "name": "MoMo — Ví Điện Tử & Siêu Ứng Dụng Tài Chính",
+  "description": "Ứng dụng ví điện tử MoMo hỗ trợ chuyển tiền miễn phí, quét mã VietQR, thanh toán hóa đơn, nạp điện thoại, Túi Thần Tài sinh lời và săn ưu đãi mỗi ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
